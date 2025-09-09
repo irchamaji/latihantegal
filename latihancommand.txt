@@ -1,0 +1,100 @@
+15-01-2025 Andi naik kereta
+19-03-2025 Siti mengunjungi teman
+13-01-2025 Doni menonton film
+15-02-2025 Wati belajar linux
+11-01-2025 Dewi pergi ke pasar
+19-04-2025 Andi makan bakso
+24-01-2025 Agus makan bakso
+05-01-2025 Joko menonton film
+10-03-2025 Andi berangkat ke semarang
+07-04-2025 Joko membeli sate kambing
+26-04-2025 Siti mengunjungi teman
+03-04-2025 Andi pergi ke pasar
+02-04-2025 Rina makan bakso
+27-02-2025 Agus berangkat ke semarang
+02-01-2025 Tono pergi ke pasar
+13-01-2025 Joko bermain bola
+16-04-2025 Tono bermain bola
+09-04-2025 Budi mengunjungi teman
+26-02-2025 Budi berangkat ke semarang
+22-01-2025 Budi naik kereta
+01-03-2025 Doni makan bakso
+08-03-2025 Doni pergi ke pasar
+04-03-2025 Tono naik kereta
+14-04-2025 Agus membeli sate kambing
+21-01-2025 Dewi berangkat ke semarang
+18-03-2025 Andi bermain bola
+23-02-2025 Andi naik kereta
+31-01-2025 Tono berangkat ke semarang
+19-03-2025 Agus minum kopi
+23-01-2025 Andi pergi ke pasar
+02-03-2025 Siti membeli sate kambing
+12-01-2025 Rina makan bakso
+05-04-2025 Doni mengunjungi teman
+25-01-2025 Tono bermain bola
+27-02-2025 Budi belajar linux
+25-02-2025 Tono pergi ke pasar
+01-02-2025 Budi bermain bola
+20-04-2025 Siti menonton film
+05-04-2025 Joko naik kereta
+20-04-2025 Dewi pergi ke pasar
+30-01-2025 Doni membeli sate kambing
+09-03-2025 Dewi belajar linux
+03-01-2025 Dewi belajar linux
+29-04-2025 Dewi menonton film
+25-01-2025 Joko berangkat ke semarang
+05-01-2025 Budi mengunjungi teman
+11-01-2025 Wati membeli sate kambing
+01-01-2025 Wati belajar linux
+02-01-2025 Rina menonton film
+28-04-2025 Siti menonton film
+10-02-2025 Rina menonton film
+10-02-2025 Rina bermain bola
+14-04-2025 Agus naik kereta
+24-02-2025 Tono menonton film
+10-03-2025 Joko bermain bola
+11-04-2025 Joko mengunjungi teman
+06-01-2025 Rina berangkat ke semarang
+27-03-2025 Agus pergi ke pasar
+13-03-2025 Joko belajar linux
+19-02-2025 Siti berangkat ke semarang
+03-02-2025 Andi minum kopi
+03-04-2025 Dewi belajar linux
+23-01-2025 Joko belajar linux
+23-04-2025 Budi bermain bola
+04-04-2025 Rina belajar linux
+27-03-2025 Tono belajar linux
+23-01-2025 Wati mengunjungi teman
+20-02-2025 Tono bermain bola
+23-04-2025 Tono naik kereta
+31-01-2025 Budi mengunjungi teman
+09-02-2025 Joko mengunjungi teman
+14-01-2025 Joko belajar linux
+23-01-2025 Andi pergi ke pasar
+15-04-2025 Agus membeli sate kambing
+07-02-2025 Dewi minum kopi
+18-01-2025 Siti makan bakso
+07-04-2025 Siti membeli sate kambing
+16-01-2025 Wati berangkat ke semarang
+10-01-2025 Joko makan bakso
+08-02-2025 Andi menonton film
+07-03-2025 Rina makan bakso
+05-03-2025 Tono minum kopi
+09-01-2025 Budi bermain bola
+08-01-2025 Rina mengunjungi teman
+05-02-2025 Agus berangkat ke semarang
+26-04-2025 Andi bermain bola
+01-04-2025 Wati makan bakso
+13-01-2025 Dewi mengunjungi teman
+31-03-2025 Wati mengunjungi teman
+02-03-2025 Agus belajar linux
+15-02-2025 Wati mengunjungi teman
+22-04-2025 Andi membeli sate kambing
+10-01-2025 Agus mengunjungi teman
+13-03-2025 Rina makan bakso
+03-02-2025 Tono belajar linux
+25-04-2025 Budi belajar linux
+19-01-2025 Andi pergi ke pasar
+18-01-2025 Tono mengunjungi teman
+03-01-2025 Rina mengunjungi teman
+11-02-2025 Andi membeli sate kambing
